@@ -1,11 +1,5 @@
 # Security Testing of a Simulated Web Application (DVWA)
 
-## Student Details
-- Name: YAGANTI SREEVARDHAN REDDY
-- Roll Number: 23102A010189
-- Course: B.Tech Final Year CSE-AIML
-- University: MOHAN BABU UNIVERSITY
-
 ## Project Overview
 This project performs a basic vulnerability assessment of Damn Vulnerable Web Application (DVWA) in a controlled local lab environment. The purpose is to understand common web application vulnerabilities, perform safe tests, document observations, and recommend security improvements.
 
